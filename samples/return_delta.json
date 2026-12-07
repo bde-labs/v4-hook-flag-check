@@ -1,0 +1,8 @@
+{"hooks": [
+    {"name": "bsrd-alone", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0008", "fee": 3000, "declared": ["beforeSwapReturnDelta"]},
+    {"name": "asrd-alone", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0004", "fee": 3000, "declared": ["afterSwapReturnDelta"]},
+    {"name": "aalrd-alone", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0002", "fee": 3000, "declared": ["afterAddLiquidityReturnDelta"]},
+    {"name": "arlrd-alone", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0001", "fee": 3000, "declared": ["afterRemoveLiquidityReturnDelta"]},
+    {"name": "asrd-with-before-only", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0084", "fee": 3000, "declared": ["beforeSwap", "afterSwapReturnDelta"]},
+    {"name": "aalrd-ok", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0402", "fee": 3000, "declared": ["afterAddLiquidity", "afterAddLiquidityReturnDelta"]}
+]}
