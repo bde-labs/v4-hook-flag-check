@@ -1,0 +1,10 @@
+{"hooks": [
+    {"name": "zero-dynamic", "address": "0x0000000000000000000000000000000000000000", "fee": 8388608, "declared": []},
+    {"name": "zero-static", "address": "0x0000000000000000000000000000000000000000", "fee": 3000, "declared": []},
+    {"name": "no-flags-static", "address": "0x1a2b3c4d5e6f00112233445566778899aabb4000", "fee": 3000, "declared": []},
+    {"name": "no-flags-dynamic", "address": "0x1a2b3c4d5e6f00112233445566778899aabb4000", "fee": 8388608, "declared": []},
+    {"name": "fee-too-large", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 1000001, "declared": ["afterSwap"]},
+    {"name": "fee-at-max", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 1000000, "declared": ["afterSwap"]},
+    {"name": "dynamic-with-flag", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 8388608, "declared": ["afterSwap"]},
+    {"name": "above-dynamic", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 8388609, "declared": ["afterSwap"]}
+]}

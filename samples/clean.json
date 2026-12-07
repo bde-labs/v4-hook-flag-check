@@ -1,0 +1,10 @@
+{"hooks": [
+    {"name": "init-and-add", "address": "0x1a2b3c4d5e6f00112233445566778899aabb2400", "fee": 3000, "declared": ["beforeInitialize", "afterAddLiquidity"]},
+    {"name": "swap-pair", "address": "0x00000000000000000000000000000000000000c0", "fee": 500, "declared": ["beforeSwap", "afterSwap"]},
+    {"name": "bits-above-13", "address": "0x1a2b3c4d5e6f00112233445566778899aabb40c0", "fee": 500, "declared": ["beforeSwap", "afterSwap"]},
+    {"name": "delta-pair", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0088", "fee": 100, "declared": ["beforeSwap", "beforeSwapReturnDelta"]},
+    {"name": "dynamic-no-flags", "address": "0x1a2b3c4d5e6f00112233445566778899aabb4000", "fee": 8388608, "declared": []},
+    {"name": "zero-static", "address": "0x0000000000000000000000000000000000000000", "fee": 3000, "declared": []},
+    {"name": "max-fee", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 1000000, "declared": ["afterSwap"]},
+    {"name": "order-free", "address": "0x1a2b3c4d5e6f00112233445566778899aabb2400", "fee": 3000, "declared": ["afterAddLiquidity", "beforeInitialize", "afterAddLiquidity"]}
+]}

@@ -1,0 +1,13 @@
+{"hooks": [
+    {"name": "short-address", "address": "0x2400", "fee": 3000, "declared": []},
+    {"name": "no-prefix", "address": "000000000000000000000000000000000000c0c0", "fee": 3000, "declared": []},
+    {"name": "not-hex", "address": "0x00000000000000000000000000000000000000zz", "fee": 3000, "declared": []},
+    {"name": "missing-fee", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "declared": ["afterSwap"]},
+    {"name": "missing-all"},
+    {"name": "unknown-flag", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 3000, "declared": ["afterSwap", "beforeEverything", "AfterSwap"]},
+    {"name": "float-fee", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 3000.0, "declared": ["afterSwap"]},
+    {"name": "negative-fee", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": -1, "declared": ["afterSwap"]},
+    {"name": "string-declared", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 3000, "declared": "afterSwap"},
+    {"name": "bad name!", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0040", "fee": 3000, "declared": ["afterSwap"]},
+    7
+]}

@@ -1,0 +1,7 @@
+{"hooks": [
+    {"name": "extra-declared", "address": "0x1a2b3c4d5e6f00112233445566778899aabb00c0", "fee": 3000, "declared": ["beforeSwap", "afterSwap", "beforeDonate"]},
+    {"name": "extra-in-address", "address": "0x1a2b3c4d5e6f00112233445566778899aabb2400", "fee": 3000, "declared": ["beforeInitialize"]},
+    {"name": "both-ways", "address": "0x1a2b3c4d5e6f00112233445566778899aabb00c0", "fee": 3000, "declared": ["beforeSwap", "afterDonate"]},
+    {"name": "empty-declared", "address": "0x1a2b3c4d5e6f00112233445566778899aabb0080", "fee": 3000, "declared": []},
+    {"name": "exact", "address": "0x1a2b3c4d5e6f00112233445566778899aabb3fff", "fee": 3000, "declared": ["beforeInitialize", "afterInitialize", "beforeAddLiquidity", "afterAddLiquidity", "beforeRemoveLiquidity", "afterRemoveLiquidity", "beforeSwap", "afterSwap", "beforeDonate", "afterDonate", "beforeSwapReturnDelta", "afterSwapReturnDelta", "afterAddLiquidityReturnDelta", "afterRemoveLiquidityReturnDelta"]}
+]}
